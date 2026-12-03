@@ -18,6 +18,7 @@
 
 ## Commands and verification
 - `bun run dev` (or `bun run start`), `bun run deploy`, `bun run type-check`, `bun run format`, `bun run lint:fix`, `bun run cf-typegen`.
+- Functional MCP check: start the Worker, run `npx @mcpjam/inspector@latest`, then connect MCPJam to the Worker’s `/mcp` Streamable HTTP endpoint (or `/sse` for legacy SSE).
 - There is no test suite or CI workflow. `bunx biome check src` currently reports existing issues; avoid unrelated formatting churn. Biome covers `src/**/*`, not generated `worker-configuration.d.ts`.
 
 ## Code map
