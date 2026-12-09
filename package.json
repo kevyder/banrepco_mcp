@@ -18,7 +18,7 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.9",
-		"@mcpjam/inspector": "3.27.2",
+		"@mcpjam/inspector": "3.28.0",
 		"@types/node": "26.6.11",
 		"autoskills": "0.4.1",
 		"typescript": "7.0.2",
